@@ -4,9 +4,9 @@ I'm a full-stack engineer (React · TypeScript · Node) building AI-powered web 
 
 ## 🚀 Live
 - **[YTCatchup](https://ytcatchup.com)** ([repo](https://github.com/jeanbeanie/better-yt-tv)): catch up on your YouTube subscriptions without the algorithm. React, Node, Postgres, on Railway. [Try the demo](https://ytcatchup.com/demo)
+- **[Lumber Camp Biome Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3584277707)** ([repo](https://github.com/jeanbeanie/LumberCampBiomePatch)): RimWorld mod on the Steam Workshop, updated for 1.7
 - **[Colony Clicker](https://jeanbeanie.github.io/tiny-games/colony-clicker/)** ([repo](https://github.com/jeanbeanie/tiny-games)): a minimalist idle game about managing a growing colony with limited resources
 - **[pomoRPG](https://jeanbeanie.github.io/pomoRPG/)** ([repo](https://github.com/jeanbeanie/pomoRPG)): a Pomodoro timer with RPG progression
-- **[Lumber Camp Biome Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3584277707)** ([repo](https://github.com/jeanbeanie/LumberCampBiomePatch)): RimWorld mod on the Steam Workshop, updated for 1.7
 - **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
 
 ## 🤖 AI projects
