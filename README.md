@@ -10,7 +10,7 @@ Full-stack engineer (React · TypeScript · Node) building AI-powered web apps, 
 - **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
 
 ## 🤖 AI projects
-- **[recipe-genie](https://github.com/jeanbeanie/recipe-genie)**: photo of a dish → a recipe you can scale and tweak. Planned and reviewed like a real team project
+- **[recipe-genie](https://github.com/jeanbeanie/recipe-genie)**: photo of a dish → a recipe you can scale and tweak.
 - **[python-agent](https://github.com/jeanbeanie/python-agent)**: a terminal chat agent (LangChain/LangGraph + OpenAI) with tools for active coders
 - **[ai-quick-app](https://github.com/jeanbeanie/ai-quick-app)**: template for spinning up small AI web apps fast
 
