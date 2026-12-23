@@ -1,4 +1,4 @@
-# Hi 👋🏽, I'm Jeane (aka JeanBeanie) 🌺
+# Hi! I'm Jeane (aka JeanBeanie) 🌺
 
 I'm a full-stack engineer (React · TypeScript · Node) building AI-powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev).
 
