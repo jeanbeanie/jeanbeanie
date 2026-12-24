@@ -2,12 +2,15 @@
 
 I'm a full-stack engineer (React · TypeScript · Node) building AI-powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev).
 
-## 🚀 Live
+## 🌐 Web projects
 - **[YTCatchup](https://ytcatchup.com)** ([repo](https://github.com/jeanbeanie/better-yt-tv)): catch up on your YouTube subscriptions without the algorithm. React, Node, Postgres, on Railway. [Try the demo](https://ytcatchup.com/demo)
+- **[MingLing](https://github.com/jeanbeanie/mingling)**: create and find casual, free pop-up social moments nearby, from coffee at the park to pickup games and body-doubling work sessions
+- **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
+
+## 🎮 Games & mods
 - **[Lumber Camp Biome Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3584277707)** ([repo](https://github.com/jeanbeanie/LumberCampBiomePatch)): RimWorld mod on the Steam Workshop, updated for 1.7
 - **[Colony Clicker](https://jeanbeanie.github.io/tiny-games/colony-clicker/)** ([repo](https://github.com/jeanbeanie/tiny-games)): a minimalist idle game about managing a growing colony with limited resources
 - **[pomoRPG](https://jeanbeanie.github.io/pomoRPG/)** ([repo](https://github.com/jeanbeanie/pomoRPG)): a Pomodoro timer with RPG progression
-- **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
 
 ## 🤖 AI projects
 - **[recipe-genie](https://github.com/jeanbeanie/recipe-genie)**: photo of a dish → a recipe you can scale and tweak.
