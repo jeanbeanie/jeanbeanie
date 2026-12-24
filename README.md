@@ -1,10 +1,10 @@
 # Hi! I'm Jeane (aka JeanBeanie) 🌺
 
-I'm a full-stack engineer (React · TypeScript · Node) building AI-powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev).
+I'm a full stack engineer (React · TypeScript · Node) building AI powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev).
 
 ## 🌐 Web projects
 - **[YTCatchup](https://ytcatchup.com)** ([repo](https://github.com/jeanbeanie/better-yt-tv)): catch up on your YouTube subscriptions without the algorithm. React, Node, Postgres, on Railway. [Try the demo](https://ytcatchup.com/demo)
-- **[MingLing](https://github.com/jeanbeanie/mingling)**: create and find casual, free pop-up social moments nearby, from coffee at the park to pickup games and body-doubling work sessions
+- **[MingLing](https://github.com/jeanbeanie/mingling)**: create and find casual, free pop up social moments nearby, from coffee at the park to pickup games and body doubling work sessions
 - **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
 
 ## 🎮 Games & mods
