@@ -4,7 +4,7 @@ I'm a full stack engineer (React · TypeScript · Node) building AI powered web 
 
 ## 🌐 Web projects
 - **[YTCatchup](https://ytcatchup.com)** ([repo](https://github.com/jeanbeanie/better-yt-tv)): catch up on your YouTube subscriptions without the algorithm. React, Node, Postgres, on Railway. [Try the demo](https://ytcatchup.com/demo)
-- **[MingLing](https://github.com/jeanbeanie/mingling)** ([repo](https://github.com/jeanbeanie/mingling)) [in active development]: create and find casual, free pop up social moments nearby, like coffee at the park, pickup games and body doubling work sessions
+- **[MingLing](https://app.mingling.social)** ([repo](https://github.com/jeanbeanie/mingling)) [in active development]: create and find casual, free pop up social moments nearby, like coffee at the park, pickup games and body doubling work sessions
 - **[jeane.dev](https://jeane.dev)** ([repo](https://github.com/jeanbeanie/jeane.dev)): my site and blog
 
 ## 🎮 Games & mods
