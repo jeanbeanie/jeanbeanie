@@ -1,6 +1,6 @@
 # Hi! I'm Jeane (aka JeanBeanie) 🌺
 
-I'm a full stack engineer (React · TypeScript · Node) building AI powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev).
+I'm a full stack engineer (React · TypeScript · Node) building AI powered web apps, dev tools and games. Every now and then I'm also writing a blog post at [jeane.dev](https://jeane.dev). Connect with me on [LinkedIn](https://www.linkedin.com/in/jeane-ramos-83339399/).
 
 ## 🌐 Web projects
 - **[YTCatchup](https://ytcatchup.com)** ([repo](https://github.com/jeanbeanie/better-yt-tv)): catch up on your YouTube subscriptions without the algorithm. React, Node, Postgres, on Railway. [Try the demo](https://ytcatchup.com/demo)
